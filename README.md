@@ -1,0 +1,9 @@
+# NTP Projelerim
+
+Nesne Tabanlı Programlama (NTP) dersi kapsamında geliştirilen haftalık C# (.NET) uygulama ve laboratuvar projeleri:
+
+- **`hafta1_ogrencikayit`**: Hafta 1 — Öğrenci Kayıt Uygulaması (`Hafta1_OgrenciKayit`)
+- **`hafta2ntp`**: Hafta 2 — Banka Hesabı Uygulaması (`Hafta2_BankaHesabi`)
+- **`hafta3ntp`**: Hafta 3 — Kütüphane Yönetim Sistemi (`Hafta3_Kutuphane`)
+- **`hafta4ntp`**: Hafta 4 — Dizi Analiz Uygulaması (`Hafta4_DiziAnaliz`)
+- **`hafta5ntp`**: Hafta 5 — Ev ve Kişi Modellemesi (`Hafta5_Evim`)
