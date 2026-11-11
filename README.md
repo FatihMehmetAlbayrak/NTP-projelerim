@@ -7,3 +7,4 @@ Nesne Tabanlı Programlama (NTP) dersi kapsamında geliştirilen haftalık C# (.
 - **`hafta3ntp`**: Hafta 3 — Kütüphane Yönetim Sistemi (`Hafta3_Kutuphane`)
 - **`hafta4ntp`**: Hafta 4 — Dizi Analiz Uygulaması (`Hafta4_DiziAnaliz`)
 - **`hafta5ntp`**: Hafta 5 — Ev ve Kişi Modellemesi (`Hafta5_Evim`)
+- **`hafta7ntp`**: Hafta 7 — İsim Alanları, Takma İsimler ve Kütüphane (.dll) (`Hafta7_IsimAlanlari`, `MatematikKutuphane`)
