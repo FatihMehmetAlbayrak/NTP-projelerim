@@ -8,3 +8,4 @@ Nesne Tabanlı Programlama (NTP) dersi kapsamında geliştirilen haftalık C# (.
 - **`hafta4ntp`**: Hafta 4 — Dizi Analiz Uygulaması (`Hafta4_DiziAnaliz`)
 - **`hafta5ntp`**: Hafta 5 — Ev ve Kişi Modellemesi (`Hafta5_Evim`)
 - **`hafta7ntp`**: Hafta 7 — İsim Alanları, Takma İsimler ve Kütüphane (.dll) (`Hafta7_IsimAlanlari`, `MatematikKutuphane`)
+- **`hafta8ntp`**: Hafta 8 — Metin İşleme Uygulaması (`Hafta8_MetinIsleme`)
