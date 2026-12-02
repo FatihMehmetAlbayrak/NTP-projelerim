@@ -10,3 +10,4 @@ Nesne Tabanlı Programlama (NTP) dersi kapsamında geliştirilen haftalık C# (.
 - **`hafta7ntp`**: Hafta 7 — İsim Alanları, Takma İsimler ve Kütüphane (.dll) (`Hafta7_IsimAlanlari`, `MatematikKutuphane`)
 - **`hafta8ntp`**: Hafta 8 — Metin İşleme Uygulaması (`Hafta8_MetinIsleme`)
 - **`hafta9ntp`**: Hafta 9 — Şekiller ve Kalıtım Uygulaması (`Hafta9_Sekiller`)
+- **`hafta10ntp`**: Hafta 10 — İstisnalar, Temsilciler/Olaylar ve Şablon Tipler (`Hafta10_Depo`)
