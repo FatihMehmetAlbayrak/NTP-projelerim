@@ -11,3 +11,4 @@ Nesne Tabanlı Programlama (NTP) dersi kapsamında geliştirilen haftalık C# (.
 - **`hafta8ntp`**: Hafta 8 — Metin İşleme Uygulaması (`Hafta8_MetinIsleme`)
 - **`hafta9ntp`**: Hafta 9 — Şekiller ve Kalıtım Uygulaması (`Hafta9_Sekiller`)
 - **`hafta10ntp`**: Hafta 10 — İstisnalar, Temsilciler/Olaylar ve Şablon Tipler (`Hafta10_Depo`)
+- **`hafta11ntp`**: Hafta 11 — Dosya İşlemleri (I/O), Önişlemci ve Göstericiler (`Hafta11_Dosya`)
