@@ -6,3 +6,6 @@
 *.suo
 *.userosscache
 *.sln.docstates
+
+# Word teslim belgeleri (GitHub'a yüklenmez)
+*.docx
